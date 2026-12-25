@@ -34,7 +34,7 @@ jobs:
 
       - name: Run release please
         id: release_please
-        uses: googleapis/release-please-action@v4
+        uses: googleapis/release-please-action@v5
         with:
           token: ${{ secrets.GH_DEPLOY_TOKEN }}
           config-file: ${{ inputs.config_file }}
